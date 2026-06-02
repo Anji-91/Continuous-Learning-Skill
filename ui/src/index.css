@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark: #0a0a0a;
+  --color-dark-surface: #171717;
+  --color-dark-border: #262626;
+  --color-accent: #3b82f6;
+}
+
+@layer base {
+  body {
+    background: #0a0a0a;
+    color: #e5e7eb;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}

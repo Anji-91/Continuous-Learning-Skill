@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+.env.local
+
+# Node / Vite
+ui/node_modules/
+ui/dist/
+ui/.vite/
+ui/node_modules/.tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.cursor/
+.vscode/
+.idea/
+
+# Runtime data
+*.log
+chroma/
+data/
+tmp/
